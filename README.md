@@ -1,8 +1,8 @@
 <h1 >Hi 👋 I'm Shams</h1>
-<h3 >A Systems and Security engineer living for the thrill of bringing ideas to life ✨</h3>
+<h3 >A Systems and Security Engineer building privacy-preserving infrastructure and writing about how it works ✨</h3>
 
 #### Currently working on:
-- writing a projects section and drafting a technical self-hosting guide for [my blog](https://freesouls.dev)
+- drafting a technical self-hosting guide for [my blog](https://freesouls.dev)
 - contributing to community open-source projects
 - expanding my homelab
 - scouting companies I'm interested in
